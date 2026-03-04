@@ -1,0 +1,22 @@
+﻿ticket_id	user_id	route_id	seat_number
+1	3	1	6
+2	3	1	7
+3	3	1	8
+4	3	1	9
+6	3	1	1
+7	3	1	2
+8	3	1	3
+9	3	1	4
+10	3	1	5
+11	10	5	6
+user_id	name	email
+1	prasanna	pras@gmail.com
+2	prasanna	prasa@gmail.com
+3	harsha	hars@gmail.com
+4	routeAdmin	r1@test.com
+5	prasanna	12345
+6	prasanna	prasann@gmail.com
+7	prasanna	poiuytre@gmail.com
+8	prasanna	prasanna@gmail.com
+9	prasanna	prasannachipuri@gmail.com
+10	pavani	pavani@gmail.com
